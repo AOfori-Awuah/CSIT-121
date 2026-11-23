@@ -1,0 +1,72 @@
+body {
+    background-image: url("images/background.jpg");
+}
+
+
+.topnav {
+  background-color:lightpink;
+  overflow: hidden;
+}
+
+/* Style the links inside the navigation bar */
+.topnav a {
+  float: left;
+  display: block;
+  color: maroon;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+/* Change the color of links on hover */
+.topnav a:hover {
+  background-color: pink;
+  color: darkred;
+}
+
+/* Add an active class to highlight the current page */
+.topnav a.active {
+  background-color: lightpink;
+  color: white;
+}
+
+/* Hide the link that should open and close the topnav on small screens */
+.topnav .icon {
+  display: none;
+}
+
+
+
+ul  { 
+    list-style-type:none;
+
+}
+h1 {
+    text-align: center;
+    color: brown;
+}
+
+h2 {
+    text-align: center;
+    color: brown;
+}
+
+p {
+  text-align: center;
+  color: maroon;
+}
+
+h3 {
+    color: darkred;
+}
+
+section {
+    text-align: center;
+}
+
+footer {
+    font: 12px;
+    color: mediumvioletred;
+
+}
