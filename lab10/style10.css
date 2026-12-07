@@ -1,0 +1,45 @@
+
+body {
+    background-image: url("images/background.jpg");
+}
+
+ul  { 
+    list-style-type:none;
+}
+
+h1 {
+    text-align: center;
+    color: brown;
+}
+
+h2 {
+    text-align: center;
+    color: brown;
+}
+
+p {
+    text-align: left;
+    color: maroon;
+}
+
+
+
+section {
+    text-align: left;
+}
+
+.navbar {
+    text-align:center;
+}
+
+.content-card {
+    border: 3px solid white;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+footer {
+    font: 12px;
+    color: mediumvioletred;
+}
